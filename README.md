@@ -24,4 +24,4 @@ yarn add @thirdweb-dev/react @thirdweb-dev/sdk ethers react-hot-toast
 8. Open terminal and run command: yarn dev
 
 ⭐Give this repo a star if you found some value in it. 
-Thanks!
+Thanks!    
